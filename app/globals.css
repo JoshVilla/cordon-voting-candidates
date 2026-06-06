@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #c9a84c;
+  --color-gold-hover: #a07830;
+  --color-pageant-bg: #0a0804;
+  --color-pageant-surface: #0d0a06;
+  --color-pageant-text: #e8d5a3;
+  --color-pageant-muted: #a08060;
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-montserrat);
+}
+
+body {
+  background-color: var(--color-pageant-bg);
+  color: var(--color-pageant-text);
+  font-family: var(--font-montserrat, sans-serif);
+}
